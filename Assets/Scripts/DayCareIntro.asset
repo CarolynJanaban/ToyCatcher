@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd1acd213cc80424485835239f360308, type: 3}
+  m_Name: DayCareIntro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  lines:
+  - characterName: Player
+    portrait: {fileID: 5694967420482491223, guid: 616d478e8b3420b41ab007c8f1c78693, type: 3}
+    sentence: Hello there! I love toys! And I'm going to collect all the toys in
+      this daycare! Can you help me?
+  - characterName: Grumpy Kid
+    portrait: {fileID: 4279385814704311289, guid: 9d555c2748c914240b3fe4f3f0a7f590, type: 3}
+    sentence: What toys? I gonna snatch those toys from you!
+  - characterName: Player
+    portrait: {fileID: -3020085772389621745, guid: c607f502019573a43bdafbc864ceed02, type: 3}
+    sentence: Oh my, he looks grumpy and mean. I got to avoid that kid.
